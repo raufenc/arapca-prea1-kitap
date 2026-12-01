@@ -103,39 +103,9 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p15-hareke": {
+ "p16-harf_sec_g1": {
   "page": 15,
   "label": "صَوْت 7",
-  "script": [
-   "أَ",
-   "أُ",
-   "إِ",
-   "بَ بُ بِ",
-   "تَ تُ تِ",
-   "ثَ ثُ ثِ"
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p15-hareke_sec": {
-  "page": 15,
-  "label": "صَوْت 8",
-  "script": [
-   "1: بَ",
-   "2: تِ",
-   "3: ثُ",
-   "4: بُ",
-   "5: تَ",
-   "6: ثِ"
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p16-harf_sec_g1": {
-  "page": 16,
-  "label": "صَوْت 9",
   "script": [
    "ب",
    "ت",
@@ -149,8 +119,8 @@ window.SES={
   "audio": ""
  },
  "p17-harf_sec_g2": {
-  "page": 17,
-  "label": "صَوْت 10",
+  "page": 16,
+  "label": "صَوْت 8",
   "script": [
    "ح",
    "خ",
@@ -163,9 +133,9 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p19-v12_p19_ilk_harf_g1": {
-  "page": 19,
-  "label": "صَوْت 11",
+ "p18-v12_p18_ilk_harf_g1": {
+  "page": 17,
+  "label": "صَوْت 9",
   "script": [
    "بِطّيخ",
    "تَمْر",
@@ -177,8 +147,8 @@ window.SES={
   "audio": ""
  },
  "p19-v12_p19_ilk_harf_g2": {
-  "page": 19,
-  "label": "صَوْت 12",
+  "page": 18,
+  "label": "صَوْت 10",
   "script": [
    "جَبَل",
    "حَليب",
@@ -189,67 +159,34 @@ window.SES={
   "audio": ""
  },
  "p20-ifade": {
-  "page": 20,
-  "label": "صَوْت 13",
+  "page": 19,
+  "label": "صَوْت 11",
   "script": [
    "لَيْلى: السَّلام عَلَيْكُم.",
    "مَرْيَم: وَعَلَيْكُم السَّلام.",
    "حامِد: صَباح الخَيْر.",
-   "سامي: صَباح النّور.",
-   "لَيْلى: مَساء الخَيْر.",
-   "مَرْيَم: مَساء النّور.",
-   "حامِد: مَرْحَبًا.",
-   "سامي: مَرْحَبًا بِكَ."
+   "سامي: صَباح النّور."
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
- "p20-ifade_sira": {
-  "page": 20,
-  "label": "صَوْت 14",
+ "p20-ifade_sec": {
+  "page": 19,
+  "label": "صَوْت 12",
   "script": [
-   "السَّلام عَلَيْكُم. — وَعَلَيْكُم السَّلام.",
-   "صَباح الخَيْر. — صَباح النّور.",
-   "مَساء الخَيْر. — مَساء النّور.",
-   "مَرْحَبًا. — مَرْحَبًا بِكَ."
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p21-ifade_b": {
-  "page": 21,
-  "label": "صَوْت 15",
-  "script": [
-   "لَيْلى: أَهْلًا وَسَهْلًا.",
-   "مَرْيَم: أَهْلًا بِكِ.",
-   "حامِد: كَيْف حالُكَ؟",
-   "سامي: أَنا بِخَيْر.",
-   "لَيْلى: مَع السَّلامَة.",
-   "مَرْيَم: في أَمان اللّٰه.",
-   "حامِد: إِلى اللِّقاء.",
-   "سامي: مَع السَّلامَة."
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p21-ifade_sec": {
-  "page": 21,
-  "label": "صَوْت 16",
-  "script": [
-   "[Örnek: Leyla sesi; konuşmacı adını okuma.] أَهْلًا وَسَهْلًا.",
-   "[2 numaralı satır; Meryem sesi; adı okuma.] في أَمان الله.",
-   "[3 numaralı satır; Hamid sesi; adı okuma.] إِلى اللِّقاء."
+   "مِثال: صَباح الخَيْر.",
+   "1: السَّلام عَلَيْكُم.",
+   "2: صَباح النّور.",
+   "3: وَعَلَيْكُم السَّلام."
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p22-ac12_dinle_22": {
-  "page": 22,
-  "label": "صَوْت 17",
+  "page": 20,
+  "label": "صَوْت 13",
   "script": [
    "[Önce أَتَعَلَّمُ: dinle ve tekrar et; sonra resim seçme.]",
    "مَساء الخَيْر — مَساء النّور",
@@ -264,8 +201,8 @@ window.SES={
   "audio": ""
  },
  "p22-ac12_konus_22": {
-  "page": 22,
-  "label": "صَوْت 18",
+  "page": 20,
+  "label": "صَوْت 14",
   "script": [
    "مَساء الخَيْر. — مَساء النّور.",
    "السَّلام عَلَيْكُم.",
@@ -276,8 +213,8 @@ window.SES={
   "audio": ""
  },
  "p23-anlama_2": {
-  "page": 23,
-  "label": "صَوْت 19",
+  "page": 21,
+  "label": "صَوْت 15",
   "script": [
    "مَساء الخَيْر.",
    "مَع السَّلامَة.",
@@ -287,9 +224,86 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p24-harf_sec_g3": {
+ "p220-ifade_2": {
+  "page": 22,
+  "label": "صَوْت 16",
+  "script": [
+   "لَيْلى: مَساء الخَيْر.",
+   "مَرْيَم: مَساء النّور.",
+   "حامِد: مَرْحَبًا.",
+   "سامي: مَرْحَبًا بِكَ."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p220-ifade_2_sec": {
+  "page": 22,
+  "label": "صَوْت 17",
+  "script": [
+   "مِثال: مَرْحَبًا.",
+   "1: مَساء النّور.",
+   "2: مَرْحَبًا بِكَ.",
+   "3: مَساء الخَيْر."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p21-ifade_b": {
+  "page": 23,
+  "label": "صَوْت 18",
+  "script": [
+   "لَيْلى: أَهْلًا وَسَهْلًا.",
+   "مَرْيَم: أَهْلًا بِكِ.",
+   "حامِد: كَيْف حالُكَ؟",
+   "سامي: أَنا بِخَيْر."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p21-ifade_b_sec": {
+  "page": 23,
+  "label": "صَوْت 19",
+  "script": [
+   "مِثال: كَيْف حالُكَ؟",
+   "1: أَنا بِخَيْر.",
+   "2: أَهْلًا وَسَهْلًا.",
+   "3: أَهْلًا بِكِ."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p221-ifade_b2": {
   "page": 24,
   "label": "صَوْت 20",
+  "script": [
+   "لَيْلى: مَع السَّلامَة.",
+   "مَرْيَم: في أَمان اللّٰه.",
+   "حامِد: إِلى اللِّقاء.",
+   "سامي: مَع السَّلامَة."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p221-ifade_b2_sec": {
+  "page": 24,
+  "label": "صَوْت 21",
+  "script": [
+   "مِثال: إِلى اللِّقاء.",
+   "1: في أَمان الله.",
+   "2: مَع السَّلامَة."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p24-harf_sec_g3": {
+  "page": 25,
+  "label": "صَوْت 22",
   "script": [
    "د",
    "ر",
@@ -303,8 +317,8 @@ window.SES={
   "audio": ""
  },
  "p25-harf_sec_g4": {
-  "page": 25,
-  "label": "صَوْت 21",
+  "page": 26,
+  "label": "صَوْت 23",
   "script": [
    "ش",
    "س",
@@ -318,8 +332,8 @@ window.SES={
   "audio": ""
  },
  "p26-harf_sec_g5": {
-  "page": 26,
-  "label": "صَوْت 22",
+  "page": 27,
+  "label": "صَوْت 24",
   "script": [
    "ط",
    "غ",
@@ -333,8 +347,8 @@ window.SES={
   "audio": ""
  },
  "p27-harf_sec_g6": {
-  "page": 27,
-  "label": "صَوْت 23",
+  "page": 28,
+  "label": "صَوْت 25",
   "script": [
    "ق",
    "ك",
@@ -348,8 +362,8 @@ window.SES={
   "audio": ""
  },
  "p28-harf_sec_g7": {
-  "page": 28,
-  "label": "صَوْت 24",
+  "page": 29,
+  "label": "صَوْت 26",
   "script": [
    "م",
    "ن",
@@ -357,36 +371,6 @@ window.SES={
    "و",
    "ي",
    "ه"
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p29-med": {
-  "page": 29,
-  "label": "صَوْت 25",
-  "script": [
-   "بَ — بَا",
-   "بُ — بُو",
-   "بِ — بِي",
-   "بَاب",
-   "بُوم",
-   "طَبِيب"
-  ],
-  "version": "v12",
-  "status": "recording-required",
-  "audio": ""
- },
- "p29-med_sec": {
-  "page": 29,
-  "label": "صَوْت 26",
-  "script": [
-   "1: بَا",
-   "2: تُ",
-   "3: ثِي",
-   "4: جَ",
-   "5: حُو",
-   "6: خِي"
   ],
   "version": "v12",
   "status": "recording-required",
@@ -470,9 +454,164 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p33-v12_p33_hece12_1": {
+ "p301-v13_alfa_1": {
   "page": 33,
   "label": "صَوْت 33",
+  "script": [
+   "أَلِف، باء، تاء، ثاء، جيم، حاء، خاء",
+   "دال، ذال، راء، زاي، سين، شين، صاد",
+   "ضاد، طاء، ظاء، عَيْن، غَيْن، فاء، قاف",
+   "كاف، لام، ميم، نون، هاء، واو، ياء"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p15-hareke": {
+  "page": 35,
+  "label": "صَوْت 34",
+  "script": [
+   "أَ",
+   "أُ",
+   "إِ",
+   "بَ بُ بِ",
+   "تَ تُ تِ",
+   "ثَ ثُ ثِ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p15-hareke_sec": {
+  "page": 35,
+  "label": "صَوْت 35",
+  "script": [
+   "1: بَ",
+   "2: تِ",
+   "3: ثُ",
+   "4: بُ",
+   "5: تَ",
+   "6: ثِ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p303-v13_h1_2": {
+  "page": 36,
+  "label": "صَوْت 36",
+  "script": [
+   "مِثال: بَ",
+   "١. جِ",
+   "٢. دُ",
+   "٣. رُ",
+   "٤. سَ",
+   "٥. فِ",
+   "٦. كِ",
+   "٧. لَ",
+   "٨. مُ",
+   "٩. نِ",
+   "١٠. عَ",
+   "١١. قُ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p304-v13_h2_1": {
+  "page": 37,
+  "label": "صَوْت 37",
+  "script": [
+   "مِثال: سَ",
+   "١. تُ",
+   "٢. خِ",
+   "٣. ذَ",
+   "٤. صُ",
+   "٥. طِ",
+   "٦. غَ",
+   "٧. قُ",
+   "٨. هِ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p304-v13_h2_2": {
+  "page": 37,
+  "label": "صَوْت 38",
+  "script": [
+   "مِثال: سِ، بَ، مَ، حُ",
+   "١. عَ، دُ، نُ، كِ",
+   "٢. رُ، ثِ، شِ، فَ",
+   "٣. زَ، هُ، طُ، جِ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p305-v13_h3_1": {
+  "page": 38,
+  "label": "صَوْت 39",
+  "script": [
+   "مِثال: بِ، بِ، بَ",
+   "١. تُ، تَ، تُ",
+   "٢. جِ، جِ، جُ",
+   "٣. رَ، رِ، رَ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p29-med": {
+  "page": 39,
+  "label": "صَوْت 40",
+  "script": [
+   "بَ — بَا",
+   "بُ — بُو",
+   "بِ — بِي",
+   "بَاب",
+   "بُوم",
+   "طَبِيب"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p29-med_sec": {
+  "page": 39,
+  "label": "صَوْت 41",
+  "script": [
+   "1: بَا",
+   "2: تُ",
+   "3: ثِي",
+   "4: جَ",
+   "5: حُو",
+   "6: خِي"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p306-v13_m1_1": {
+  "page": 40,
+  "label": "صَوْت 42",
+  "script": [
+   "مِثال: بَا",
+   "١. تُو",
+   "٢. ثُو",
+   "٣. حَا",
+   "٤. خَا",
+   "٥. دُو",
+   "٦. سِي",
+   "٧. صُو"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p33-v12_p33_hece12_1": {
+  "page": 41,
+  "label": "صَوْت 43",
   "script": [
    "أَ أُ إِ",
    "بَاب",
@@ -493,21 +632,21 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p33-v12_p33_v11_b_29_1": {
-  "page": 33,
-  "label": "صَوْت 34",
+ "p33-v12_p33_v13_41_2": {
+  "page": 41,
+  "label": "صَوْت 44",
   "script": [
-   "مَوْز",
-   "شَمْس",
-   "قَلَم"
+   "بَيْت",
+   "جَبَل",
+   "قَلْب"
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p34-v12_p34_hece12_1": {
-  "page": 34,
-  "label": "صَوْت 35",
+  "page": 42,
+  "label": "صَوْت 45",
   "script": [
    "دَ دُ دِ دَا دُو دِي",
    "دِيك",
@@ -522,9 +661,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p34-v12_p34_hece12_2": {
-  "page": 34,
-  "label": "صَوْت 36",
+ "p34-hece_sec_42": {
+  "page": 42,
+  "label": "صَوْت 46",
+  "script": [
+   "مِثال: دُو",
+   "1: ذَا",
+   "2: رَا",
+   "3: زِ"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p234-v12_p234_hece12_1": {
+  "page": 43,
+  "label": "صَوْت 47",
   "script": [
    "سَ سُ سِ سَا سُو سِي",
    "سُوق",
@@ -539,9 +691,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p234-hece_sec_43": {
+  "page": 43,
+  "label": "صَوْت 48",
+  "script": [
+   "مِثال: سَا",
+   "1: شَ",
+   "2: صُو",
+   "3: ضِي"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p35-v12_p35_hece12_1": {
-  "page": 35,
-  "label": "صَوْت 37",
+  "page": 44,
+  "label": "صَوْت 49",
   "script": [
    "طَ طُ طِ طَا طُو طِي",
    "طَالِب",
@@ -556,9 +721,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p35-v12_p35_hece12_2": {
-  "page": 35,
-  "label": "صَوْت 38",
+ "p35-hece_sec_44": {
+  "page": 44,
+  "label": "صَوْت 50",
+  "script": [
+   "مِثال: طَا",
+   "1: ظَ",
+   "2: عَا",
+   "3: غِي"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p235-v12_p235_hece12_1": {
+  "page": 45,
+  "label": "صَوْت 51",
   "script": [
    "فَ فُ فِ فَا فُو فِي",
    "فِيل",
@@ -573,9 +751,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p235-hece_sec_45": {
+  "page": 45,
+  "label": "صَوْت 52",
+  "script": [
+   "مِثال: فِي",
+   "1: قَا",
+   "2: كُو",
+   "3: لُو"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p36-v12_p36_hece12_1": {
-  "page": 36,
-  "label": "صَوْت 39",
+  "page": 46,
+  "label": "صَوْت 53",
   "script": [
    "مَ مُ مِ مَا مُو مِي",
    "يَمَامَة",
@@ -584,7 +775,7 @@ window.SES={
    "هَ هُ هِ هَا هُو هِي",
    "هَاتِف",
    "وَ وُ وِ وَا وُو وِي",
-   "وَاحِد",
+   "وَادي",
    "يَ يُ يِ يَا يُو يِي",
    "يَاسَمين"
   ],
@@ -592,22 +783,21 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p37-v12_p37_v11_b_28_2": {
-  "page": 37,
-  "label": "صَوْت 40",
+ "p36-v12_p36_v11_b_29_1": {
+  "page": 46,
+  "label": "صَوْت 54",
   "script": [
-   "مَوْز، مَوْز",
-   "شَمْس، شَمْس",
-   "قَلَم، قَلَم",
-   "يَد، يَد"
+   "مَوْز",
+   "شَمْس",
+   "قَلَم"
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p38-benzer_yazi": {
-  "page": 38,
-  "label": "صَوْت 41",
+  "page": 48,
+  "label": "صَوْت 55",
   "script": [
    "ب ت ث ن",
    "ج ح خ",
@@ -624,8 +814,8 @@ window.SES={
   "audio": ""
  },
  "p39-yakin_ses": {
-  "page": 39,
-  "label": "صَوْت 42",
+  "page": 49,
+  "label": "صَوْت 56",
   "script": [
    "أَ — عَ",
    "تَ — طَ",
@@ -641,8 +831,8 @@ window.SES={
   "audio": ""
  },
  "p39-yakin_ses_sec": {
-  "page": 39,
-  "label": "صَوْت 43",
+  "page": 49,
+  "label": "صَوْت 57",
   "script": [
    "1: طَ",
    "2: سَ",
@@ -656,21 +846,47 @@ window.SES={
   "audio": ""
  },
  "p40-muhadatha_1": {
-  "page": 40,
+  "page": 50,
   "label": "فيدْيو 10",
   "script": [
    "سامي: السَّلام عَلَيْكُم.",
    "حامِد: وَعَلَيْكُم السَّلام.",
    "سامي: كَيْف حالُكَ؟",
-   "حامِد: أَنا بِخَيْر، وَالحَمْد لِلّٰه."
+   "حامِد: أَنا بِخَيْر، الحَمْد لِلّٰه."
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p41-qiraa_1": {
-  "page": 41,
-  "label": "صَوْت 44",
+  "page": 51,
+  "label": "صَوْت 58",
+  "script": [
+   "مَرْيَم: مَرْحَبًا يا لَيْلى.",
+   "لَيْلى: أَهْلًا بِكِ يا مَرْيَم.",
+   "مَرْيَم: إِلى اللِّقاء.",
+   "لَيْلى: مَع السَّلامَة."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p42-dinle_esle_52": {
+  "page": 52,
+  "label": "صَوْت 59",
+  "script": [
+   "مِثال: صَباح الخَيْر.",
+   "1: مَساء الخَيْر.",
+   "2: مَع السَّلامَة.",
+   "3: أَنا بِخَيْر."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p42-dinle_sira_52": {
+  "page": 52,
+  "label": "صَوْت 60",
   "script": [
    "مَرْيَم: مَرْحَبًا يا لَيْلى.",
    "لَيْلى: أَهْلًا بِكِ يا مَرْيَم.",
@@ -682,8 +898,8 @@ window.SES={
   "audio": ""
  },
  "p43-rol_2": {
-  "page": 43,
-  "label": "صَوْت 45",
+  "page": 53,
+  "label": "صَوْت 61",
   "script": [
    "سامي: صَباح الخَيْر.",
    "حامِد: صَباح النّور.",
@@ -695,8 +911,8 @@ window.SES={
   "audio": ""
  },
  "p44-v12_p44_konum12_0": {
-  "page": 44,
-  "label": "صَوْت 46",
+  "page": 54,
+  "label": "صَوْت 62",
   "script": [
    "ا أَوَّل: اِسْم",
    "ا وَسَط: باب",
@@ -716,10 +932,10 @@ window.SES={
   "audio": ""
  },
  "p44-v12_p44_t27_read_44": {
-  "page": 44,
-  "label": "صَوْت 47",
+  "page": 54,
+  "label": "صَوْت 63",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "ثابِت",
    "باتَ"
   ],
@@ -728,8 +944,8 @@ window.SES={
   "audio": ""
  },
  "p46-v12_p46_konum12_1": {
-  "page": 46,
-  "label": "صَوْت 48",
+  "page": 56,
+  "label": "صَوْت 64",
   "script": [
    "ج أَوَّل: جَمَل",
    "ج وَسَط: شَجَرَة",
@@ -746,10 +962,10 @@ window.SES={
   "audio": ""
  },
  "p46-v12_p46_t27_read_46": {
-  "page": 46,
-  "label": "صَوْت 49",
+  "page": 56,
+  "label": "صَوْت 65",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "حاجِب",
    "تَحْت",
    "بَحْث"
@@ -759,8 +975,8 @@ window.SES={
   "audio": ""
  },
  "p49-v12_p49_konum12_2": {
-  "page": 49,
-  "label": "صَوْت 50",
+  "page": 59,
+  "label": "صَوْت 66",
   "script": [
    "د أَوَّل: دُبّ",
    "د وَسَط: مَدْرَسَة",
@@ -780,10 +996,10 @@ window.SES={
   "audio": ""
  },
  "p49-v12_p49_t27_read_49": {
-  "page": 49,
-  "label": "صَوْت 51",
+  "page": 59,
+  "label": "صَوْت 67",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "بَرْد",
    "دار"
   ],
@@ -792,8 +1008,8 @@ window.SES={
   "audio": ""
  },
  "p50-v12_p50_konum12_3": {
-  "page": 50,
-  "label": "صَوْت 52",
+  "page": 60,
+  "label": "صَوْت 68",
   "script": [
    "س أَوَّل: سَمَك",
    "س وَسَط: مَسْجِد",
@@ -813,10 +1029,10 @@ window.SES={
   "audio": ""
  },
  "p50-v12_p50_t27_read_50": {
-  "page": 50,
-  "label": "صَوْت 53",
+  "page": 60,
+  "label": "صَوْت 69",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "صَدْر",
    "ضَرْب",
    "دَرْس",
@@ -827,8 +1043,8 @@ window.SES={
   "audio": ""
  },
  "p51-v12_p51_v11_c_52_2": {
-  "page": 51,
-  "label": "صَوْت 54",
+  "page": 61,
+  "label": "صَوْت 70",
   "script": [
    "تاج",
    "تَمْر",
@@ -839,8 +1055,8 @@ window.SES={
   "audio": ""
  },
  "p51-v12_p51_v11_c_55_2": {
-  "page": 51,
-  "label": "صَوْت 55",
+  "page": 61,
+  "label": "صَوْت 71",
   "script": [
    "صَباح",
    "جَمَل",
@@ -850,9 +1066,24 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p307-v13_a53_2": {
+  "page": 64,
+  "label": "صَوْت 72",
+  "script": [
+   "مِثال: شَمْس",
+   "١. عَصير",
+   "٢. بَيْض",
+   "٣. سَمَك",
+   "٤. مِشْط",
+   "٥. صَيْف"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p54-v12_p54_konum12_4": {
-  "page": 54,
-  "label": "صَوْت 56",
+  "page": 65,
+  "label": "صَوْت 73",
   "script": [
    "ط أَوَّل: طالِب",
    "ط وَسَط: مَطَر",
@@ -872,10 +1103,10 @@ window.SES={
   "audio": ""
  },
  "p54-v12_p54_t27_read_54": {
-  "page": 54,
-  "label": "صَوْت 57",
+  "page": 65,
+  "label": "صَوْت 74",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "عَدَس",
    "غَرْب",
    "طَبْخ",
@@ -886,8 +1117,8 @@ window.SES={
   "audio": ""
  },
  "p56-v12_p56_konum12_5": {
-  "page": 56,
-  "label": "صَوْت 58",
+  "page": 67,
+  "label": "صَوْت 75",
   "script": [
    "ف أَوَّل: فيل",
    "ف وَسَط: تُفّاح",
@@ -907,10 +1138,10 @@ window.SES={
   "audio": ""
  },
  "p56-v12_p56_t27_read_56": {
-  "page": 56,
-  "label": "صَوْت 59",
+  "page": 67,
+  "label": "صَوْت 76",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "قارِب",
    "فَجْر",
    "قَلْب"
@@ -920,10 +1151,10 @@ window.SES={
   "audio": ""
  },
  "p57-v12_p57_t27_read_57": {
-  "page": 57,
-  "label": "صَوْت 60",
+  "page": 68,
+  "label": "صَوْت 77",
   "script": [
-   "اِسْتَمِعْ، ثُمَّ اقْرَأْ.",
+   "اِسْتَمِعْ، ثُمَّ أَعِدْ.",
    "كَلْب",
    "قُفْل",
    "حِفْظ",
@@ -934,8 +1165,8 @@ window.SES={
   "audio": ""
  },
  "p59-v12_p59_konum12_6": {
-  "page": 59,
-  "label": "صَوْت 61",
+  "page": 70,
+  "label": "صَوْت 78",
   "script": [
    "م أَوَّل: مَوْز",
    "م وَسَط: شَمْس",
@@ -957,24 +1188,23 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
- "p62-v12_p62_v11_c_64_1": {
-  "page": 62,
-  "label": "صَوْت 62",
+ "p62-g62_1": {
+  "page": 75,
+  "label": "صَوْت 79",
   "script": [
-   "بَيْت",
-   "نَهْر",
-   "فيل",
-   "قَلَم",
-   "لَبَن",
-   "ثَوْب"
+   "مِثال: بَيْت",
+   "1: نَهْر",
+   "2: فيل",
+   "3: قَلَم",
+   "4: لَبَن"
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p62-v12_p62_v11_c_64_2": {
-  "page": 62,
-  "label": "صَوْت 63",
+  "page": 75,
+  "label": "صَوْت 80",
   "script": [
    "باب",
    "نور",
@@ -988,8 +1218,8 @@ window.SES={
   "audio": ""
  },
  "p64-bitismez": {
-  "page": 64,
-  "label": "صَوْت 64",
+  "page": 77,
+  "label": "صَوْت 81",
   "script": [
    "ا — باب",
    "د — ديك",
@@ -1003,12 +1233,12 @@ window.SES={
   "audio": ""
  },
  "p65-sukun": {
-  "page": 65,
-  "label": "صَوْت 65",
+  "page": 78,
+  "label": "صَوْت 82",
   "script": [
-   "بِ — بِنْت",
-   "مِ — مِنْ",
-   "عَ — عَنْ",
+   "بِنْت",
+   "مِنْ",
+   "عَنْ",
    "كَلْب",
    "مِنْ",
    "عَنْ",
@@ -1020,12 +1250,12 @@ window.SES={
   "audio": ""
  },
  "p66-shadda": {
-  "page": 66,
-  "label": "صَوْت 66",
+  "page": 79,
+  "label": "صَوْت 83",
   "script": [
-   "قِطْ + ط — قِطّ",
-   "دُبْ + ب — دُبّ",
-   "سُكْ + كَر — سُكَّر",
+   "قِطّ",
+   "دُبّ",
+   "سُكَّر",
    "قِطّ",
    "سُكَّر",
    "تُفّاح",
@@ -1037,8 +1267,8 @@ window.SES={
   "audio": ""
  },
  "p67-sukun_shadda": {
-  "page": 67,
-  "label": "صَوْت 67",
+  "page": 80,
+  "label": "صَوْت 84",
   "script": [
    "1: دُبّ",
    "2: قَلْب",
@@ -1052,8 +1282,8 @@ window.SES={
   "audio": ""
  },
  "p68-v12_p68_v11_c_68_2": {
-  "page": 68,
-  "label": "صَوْت 68",
+  "page": 81,
+  "label": "صَوْت 85",
   "script": [
    "قِطّ",
    "دُبّ",
@@ -1065,20 +1295,34 @@ window.SES={
   "audio": ""
  },
  "p68-v12_p68_v12_ys01": {
-  "page": 68,
-  "label": "صَوْت 69",
+  "page": 81,
+  "label": "صَوْت 86",
   "script": [
    "قَلْب",
    "سَيْف",
-   "طين"
+   "طين",
+   "نَخْلَة"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p69-ys02": {
+  "page": 82,
+  "label": "صَوْت 87",
+  "script": [
+   "مِثال: مَوْز",
+   "1: فَم",
+   "2: قَمَر",
+   "3: شَمْس"
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p70-tanwin": {
-  "page": 70,
-  "label": "صَوْت 70",
+  "page": 83,
+  "label": "صَوْت 88",
   "script": [
    "بَ — بًا",
    "بِ — بٍ",
@@ -1093,8 +1337,8 @@ window.SES={
   "audio": ""
  },
  "p70-tanwin_sec": {
-  "page": 70,
-  "label": "صَوْت 71",
+  "page": 83,
+  "label": "صَوْت 89",
   "script": [
    "1: بابٍ",
    "2: بَيْتٌ",
@@ -1108,8 +1352,8 @@ window.SES={
   "audio": ""
  },
  "p71-tanwin_2": {
-  "page": 71,
-  "label": "صَوْت 72",
+  "page": 84,
+  "label": "صَوْت 90",
   "script": [
    "بابًا بابٍ بابٌ",
    "قَلَمًا قَلَمٍ قَلَمٌ",
@@ -1121,8 +1365,8 @@ window.SES={
   "audio": ""
  },
  "p73-v12_p73_v11_c_72_1": {
-  "page": 73,
-  "label": "صَوْت 73",
+  "page": 86,
+  "label": "صَوْت 91",
   "script": [
    "قِطًّا",
    "دُبٌّ",
@@ -1133,8 +1377,8 @@ window.SES={
   "audio": ""
  },
  "p74-tadrib_1": {
-  "page": 74,
-  "label": "صَوْت 74",
+  "page": 87,
+  "label": "صَوْت 92",
   "script": [
    "1: بَيْتًا",
    "2: قِطٌّ",
@@ -1148,8 +1392,8 @@ window.SES={
   "audio": ""
  },
  "p75-imla_1": {
-  "page": 75,
-  "label": "صَوْت 75",
+  "page": 88,
+  "label": "صَوْت 93",
   "script": [
    "1: ث",
    "2: ح",
@@ -1165,8 +1409,8 @@ window.SES={
   "audio": ""
  },
  "p76-ilk_harf": {
-  "page": 76,
-  "label": "صَوْت 76",
+  "page": 89,
+  "label": "صَوْت 94",
   "script": [
    "1: تاج",
    "2: شَمْس",
@@ -1179,9 +1423,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p76-dinle_esle_89": {
+  "page": 89,
+  "label": "صَوْت 95",
+  "script": [
+   "السَّلام عَلَيْكُم. — وَعَلَيْكُم السَّلام.",
+   "صَباح الخَيْر. — صَباح النّور.",
+   "مَساء الخَيْر. — مَساء النّور.",
+   "كَيْف حالُكَ؟ — أَنا بِخَيْر."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p77-imla_2": {
-  "page": 77,
-  "label": "صَوْت 77",
+  "page": 90,
+  "label": "صَوْت 96",
   "script": [
    "1: باب",
    "2: نور",
@@ -1192,9 +1449,29 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p312-v13_hadis_1": {
+  "page": 94,
+  "label": "صَوْت 97",
+  "script": [
+   "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَفْشُوا السَّلَامَ بَيْنَكُمْ."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p312-v13_hadis_2": {
+  "page": 94,
+  "label": "صَوْت 98",
+  "script": [
+   "كُلُّ كِتابٍ يَبْدَأُ بِحَرْفٍ."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p80-ac12_dinle_80": {
-  "page": 80,
-  "label": "صَوْت 78",
+  "page": 96,
+  "label": "صَوْت 99",
   "script": [
    "[Önce أَتَعَلَّمُ: dinle ve tekrar et; sonra resim seçme.]",
    "ما اسْمُكَ؟ — اِسْمي سامي.",
@@ -1209,8 +1486,8 @@ window.SES={
   "audio": ""
  },
  "p80-ac12_konus_80": {
-  "page": 80,
-  "label": "صَوْت 79",
+  "page": 96,
+  "label": "صَوْت 100",
   "script": [
    "ما اسْمُكَ؟ — اِسْمي سامي.",
    "كَيْف حالُكَ؟",
@@ -1221,8 +1498,8 @@ window.SES={
   "audio": ""
  },
  "p81-dinleme_7": {
-  "page": 81,
-  "label": "صَوْت 80",
+  "page": 97,
+  "label": "صَوْت 101",
   "script": [
    "لَيْلى: مَرْحَبًا، ما اسْمُكِ؟",
    "زَيْنَب: مَرْحَبًا، اِسْمي زَيْنَب.",
@@ -1234,8 +1511,8 @@ window.SES={
   "audio": ""
  },
  "p82-ashkhas": {
-  "page": 82,
-  "label": "صَوْت 81",
+  "page": 98,
+  "label": "صَوْت 102",
   "script": [
    "طالِب — طالِبَة",
    "مُدَرِّس — مُدَرِّسَة",
@@ -1249,8 +1526,8 @@ window.SES={
   "audio": ""
  },
  "p82-ashkhas_sec": {
-  "page": 82,
-  "label": "صَوْت 82",
+  "page": 98,
+  "label": "صَوْت 103",
   "script": [
    "1: طالِبَة",
    "2: مُدَرِّسَة",
@@ -1262,13 +1539,9 @@ window.SES={
   "audio": ""
  },
  "p83-talimat": {
-  "page": 83,
-  "label": "صَوْت 83",
+  "page": 99,
+  "label": "صَوْت 104",
   "script": [
-   "اِقْرَأْ",
-   "اِقْرَئي",
-   "اُكْتُبْ",
-   "اُكْتُبي",
    "اِجْلِسْ",
    "اِجْلِسي",
    "قُمْ",
@@ -1279,8 +1552,8 @@ window.SES={
   "audio": ""
  },
  "p84-talimat_sec": {
-  "page": 84,
-  "label": "صَوْت 84",
+  "page": 100,
+  "label": "صَوْت 105",
   "script": [
    "1: اُكْتُبي",
    "2: قُمْ",
@@ -1292,8 +1565,8 @@ window.SES={
   "audio": ""
  },
  "p85-asma": {
-  "page": 85,
-  "label": "صَوْت 85",
+  "page": 101,
+  "label": "صَوْت 106",
   "script": [
    "سامي: ما اسْمُكَ؟",
    "خالِد: اِسْمي خالِد.",
@@ -1305,8 +1578,8 @@ window.SES={
   "audio": ""
  },
  "p86-v12_p86_lam_shemsi14": {
-  "page": 86,
-  "label": "صَوْت 86",
+  "page": 104,
+  "label": "صَوْت 107",
   "script": [
    "التُّفّاح",
    "الثَّوْب",
@@ -1328,8 +1601,8 @@ window.SES={
   "audio": ""
  },
  "p87-v12_p87_lam_kameri14": {
-  "page": 87,
-  "label": "صَوْت 87",
+  "page": 105,
+  "label": "صَوْت 108",
   "script": [
    "الأَرْنَب",
    "البَيْت",
@@ -1351,23 +1624,23 @@ window.SES={
   "audio": ""
  },
  "p88-marifa": {
-  "page": 88,
-  "label": "صَوْت 88",
+  "page": 106,
+  "label": "صَوْت 109",
   "script": [
-   "طالِب — الطّالِب",
-   "طالِبَة — الطّالِبَة",
-   "مُدَرِّس — المُدَرِّس",
-   "مُدَرِّسَة — المُدَرِّسَة",
-   "كِتاب — الكِتاب",
-   "دَرْس — الدَّرْس"
+   "طالِبٌ — الطّالِبُ",
+   "طالِبَةٌ — الطّالِبَةُ",
+   "مُدَرِّسٌ — المُدَرِّسُ",
+   "مُدَرِّسَةٌ — المُدَرِّسَةُ",
+   "كِتابٌ — الكِتابُ",
+   "دَرْسٌ — الدَّرْسُ"
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p89-shamsiyya": {
-  "page": 89,
-  "label": "صَوْت 89",
+  "page": 107,
+  "label": "صَوْت 110",
   "script": [
    "القَمَر",
    "الكِتاب",
@@ -1383,8 +1656,8 @@ window.SES={
   "audio": ""
  },
  "p90-qiraa_2": {
-  "page": 90,
-  "label": "صَوْت 90",
+  "page": 108,
+  "label": "صَوْت 111",
   "script": [
    "زَيْنَب: السَّلام عَلَيْكُم.",
    "لَيْلى: وَعَلَيْكُم السَّلام.",
@@ -1396,21 +1669,21 @@ window.SES={
   "audio": ""
  },
  "p91-qiraa_3": {
-  "page": 91,
-  "label": "صَوْت 91",
+  "page": 109,
+  "label": "صَوْت 112",
   "script": [
    "سامي: مَرْحَبًا، اِسْمي سامي.",
    "عُمَر: أَهْلًا يا سامي، اِسْمي عُمَر.",
    "سامي: كَيْف حالُكَ يا عُمَر؟",
-   "عُمَر: أَنا بِخَيْر. أَنا طالِب."
+   "عُمَر: أَنا بِخَيْر، الحَمْد لِلّٰه."
   ],
   "version": "v12",
   "status": "recording-required",
   "audio": ""
  },
  "p92-qiraa_4": {
-  "page": 92,
-  "label": "صَوْت 92",
+  "page": 110,
+  "label": "صَوْت 113",
   "script": [
    "يوسُف: اِسْمي يوسُف. أَنا طالِب.",
    "هُدى: اِسْمي هُدى. أَنا طالِبَة.",
@@ -1420,9 +1693,37 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p92-dinle_eh_110": {
+  "page": 110,
+  "label": "صَوْت 114",
+  "script": [
+   "مِثال: يوسُف طالِب.",
+   "1: هُدى طالِب.",
+   "2: اِسْم الطّالِبَة هُدى.",
+   "3: عَلِيّ طالِبَة."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
+ "p92-dinle_sira_110": {
+  "page": 110,
+  "label": "صَوْت 115",
+  "script": [
+   "سارَة: السَّلام عَلَيْكُم.",
+   "هُدى: وَعَلَيْكُم السَّلام.",
+   "سارَة: اِسْمي سارَة. ما اسْمُكِ؟",
+   "هُدى: اِسْمي هُدى.",
+   "سارَة: كَيْف حالُكِ يا هُدى؟",
+   "هُدى: أَنا بِخَيْر، الحَمْد لِلّٰه."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p93-rol_3": {
-  "page": 93,
-  "label": "صَوْت 93",
+  "page": 111,
+  "label": "صَوْت 116",
   "script": [
    "سامي: السَّلام عَلَيْكُم.",
    "بِلال: وَعَلَيْكُم السَّلام.",
@@ -1433,9 +1734,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p283-talimat_2": {
+  "page": 112,
+  "label": "صَوْت 117",
+  "script": [
+   "اِقْرَأْ",
+   "اِقْرَئي",
+   "اُكْتُبْ",
+   "اُكْتُبي"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p94-taa_marbuta": {
-  "page": 94,
-  "label": "صَوْت 94",
+  "page": 113,
+  "label": "صَوْت 118",
   "script": [
    "طالِب — طالِبَة",
    "مُدَرِّس — مُدَرِّسَة",
@@ -1447,8 +1761,8 @@ window.SES={
   "audio": ""
  },
  "p95-nashid_adad": {
-  "page": 95,
-  "label": "صَوْت 95",
+  "page": 114,
+  "label": "صَوْت 119",
   "script": [
    "(الأُغْنِيَة) واحِد، اِثْنان، ثَلاثَة",
    "أَرْبَعَة، خَمْسَة، سِتَّة",
@@ -1461,8 +1775,8 @@ window.SES={
   "audio": ""
  },
  "p96-v12_p96_v11_d_98_1": {
-  "page": 96,
-  "label": "صَوْت 96",
+  "page": 115,
+  "label": "صَوْت 120",
   "script": [
    "واحِد [2 saniye bekle] اِثْنان",
    "ثَلاثَة [2 saniye bekle] أَرْبَعَة",
@@ -1475,7 +1789,7 @@ window.SES={
   "audio": ""
  },
  "p99-muhadatha_2": {
-  "page": 99,
+  "page": 118,
   "label": "فيدْيو 13",
   "script": [
    "عُمَر: السَّلام عَلَيْكُم.",
@@ -1492,8 +1806,8 @@ window.SES={
   "audio": ""
  },
  "p100-imla_3": {
-  "page": 100,
-  "label": "صَوْت 97",
+  "page": 119,
+  "label": "صَوْت 121",
   "script": [
    "مِثال: طالِبَة",
    "1: والِد",
@@ -1504,8 +1818,8 @@ window.SES={
   "audio": ""
  },
  "p102-v12_p102_tadrib_2": {
-  "page": 102,
-  "label": "صَوْت 98",
+  "page": 121,
+  "label": "صَوْت 122",
   "script": [
    "1: ما اسْمُكِ؟",
    "2: كَيْف حالُكَ؟",
@@ -1517,8 +1831,8 @@ window.SES={
   "audio": ""
  },
  "p104-adad_imla": {
-  "page": 104,
-  "label": "صَوْت 99",
+  "page": 123,
+  "label": "صَوْت 123",
   "script": [
    "مِثال (أ): ٤",
    "ب: ٩",
@@ -1534,8 +1848,8 @@ window.SES={
   "audio": ""
  },
  "p105-tadrib_3": {
-  "page": 105,
-  "label": "صَوْت 100",
+  "page": 124,
+  "label": "صَوْت 124",
   "script": [
    "1: الكِتاب",
    "2: البَيْت",
@@ -1548,9 +1862,24 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p316-v13_e2_1": {
+  "page": 127,
+  "label": "صَوْت 125",
+  "script": [
+   "مِثال: قَلَم",
+   "١. بَيْت",
+   "٢. شَمْس",
+   "٣. سَمَك",
+   "٤. وَلَد",
+   "٥. قَمَر"
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p109-taqyim_1": {
-  "page": 109,
-  "label": "صَوْت 101",
+  "page": 130,
+  "label": "صَوْت 126",
   "script": [
    "مِثال: ب",
    "1: ث",
@@ -1563,8 +1892,8 @@ window.SES={
   "audio": ""
  },
  "p109-taqyim_2": {
-  "page": 109,
-  "label": "صَوْت 102",
+  "page": 130,
+  "label": "صَوْت 127",
   "script": [
    "مِثال: صَباح الخَيْر.",
    "1: اِسْمي عُمَر.",
@@ -1574,9 +1903,22 @@ window.SES={
   "status": "recording-required",
   "audio": ""
  },
+ "p110-dinle_taqyim": {
+  "page": 131,
+  "label": "صَوْت 128",
+  "script": [
+   "زَيْنَب: صَباح الخَيْر يا لَيْلى.",
+   "لَيْلى: صَباح النّور يا زَيْنَب.",
+   "زَيْنَب: كَيْف حالُكِ؟",
+   "لَيْلى: أَنا بِخَيْر، الحَمْد لِلّٰه."
+  ],
+  "version": "v12",
+  "status": "recording-required",
+  "audio": ""
+ },
  "p114-taqyim_3": {
-  "page": 114,
-  "label": "صَوْت 103",
+  "page": 135,
+  "label": "صَوْت 129",
   "script": [
    "1: بَيْتًا",
    "2: الشَّمْس",
@@ -1608,7 +1950,7 @@ window.SES={
   ]
  },
  "p16-harf_yaz_g1": {
-  "page": 16,
+  "page": 15,
   "label": "فيدْيو 3",
   "version": "v12",
   "status": "recording-required",
@@ -1618,7 +1960,7 @@ window.SES={
   ]
  },
  "p17-harf_yaz_g2": {
-  "page": 17,
+  "page": 16,
   "label": "فيدْيو 4",
   "version": "v12",
   "status": "recording-required",
@@ -1628,7 +1970,7 @@ window.SES={
   ]
  },
  "p24-harf_yaz_g3": {
-  "page": 24,
+  "page": 25,
   "label": "فيدْيو 5",
   "version": "v12",
   "status": "recording-required",
@@ -1638,7 +1980,7 @@ window.SES={
   ]
  },
  "p25-harf_yaz_g4": {
-  "page": 25,
+  "page": 26,
   "label": "فيدْيو 6",
   "version": "v12",
   "status": "recording-required",
@@ -1648,7 +1990,7 @@ window.SES={
   ]
  },
  "p26-harf_yaz_g5": {
-  "page": 26,
+  "page": 27,
   "label": "فيدْيو 7",
   "version": "v12",
   "status": "recording-required",
@@ -1658,7 +2000,7 @@ window.SES={
   ]
  },
  "p27-harf_yaz_g6": {
-  "page": 27,
+  "page": 28,
   "label": "فيدْيو 8",
   "version": "v12",
   "status": "recording-required",
@@ -1668,7 +2010,7 @@ window.SES={
   ]
  },
  "p28-harf_yaz_g7": {
-  "page": 28,
+  "page": 29,
   "label": "فيدْيو 9",
   "version": "v12",
   "status": "recording-required",
@@ -1678,7 +2020,7 @@ window.SES={
   ]
  },
  "p84-oyun": {
-  "page": 84,
+  "page": 100,
   "label": "فيدْيو 11",
   "version": "v12",
   "status": "recording-required",
@@ -1688,7 +2030,7 @@ window.SES={
   ]
  },
  "p98-arqam_yaz": {
-  "page": 98,
+  "page": 117,
   "label": "فيدْيو 12",
   "version": "v12",
   "status": "recording-required",
@@ -1698,7 +2040,7 @@ window.SES={
   ]
  },
  "p100-kitaba_4": {
-  "page": 100,
+  "page": 119,
   "label": "فيدْيو 14",
   "version": "v12",
   "status": "recording-required",
@@ -1708,7 +2050,7 @@ window.SES={
   ]
  },
  "p101-kitaba_5": {
-  "page": 101,
+  "page": 120,
   "label": "فيدْيو 15",
   "version": "v12",
   "status": "recording-required",
@@ -1718,7 +2060,7 @@ window.SES={
   ]
  },
  "p107-mahamma": {
-  "page": 107,
+  "page": 128,
   "label": "فيدْيو 16",
   "version": "v12",
   "status": "recording-required",
